@@ -1,5 +1,22 @@
+
 body{
     text-align: center;
     background-color: #0a0032;
     color: white;
+    margin: 0;
+}
+header {
+    background-color: #dbf2f6;
+    color: black;
+    overflow: hidden;
+}
+nav {
+    background-color: #298d9b;
+    color: black;
+    overflow: hidden;
+    padding: 4px;
+}
+nav a{
+    border: 2px solid black;
+    border-radius: 20%;
 }
